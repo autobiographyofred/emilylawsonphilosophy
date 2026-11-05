@@ -181,18 +181,10 @@ h3 {
   margin: 1.2rem 0 0.1rem;
 }
 .block { display: grid; gap: 0.4rem; }
+.diss { max-width: 40rem; }
 p { margin: 0; }
 .prose { display: grid; gap: 0.95rem; max-width: 40rem; }
 
-.facts {
-  background: var(--wash); border-radius: 4px;
-  padding: 1.15rem 1.3rem; display: grid; gap: 0.65rem;
-  grid-template-columns: 7.2rem minmax(0, 1fr); column-gap: 1.1rem;
-  font-size: 1.08rem;
-}
-.facts dt { font-weight: 600; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate); padding-top: 0.22rem; }
-.facts dd { margin: 0; }
-.facts .title { font-family: var(--display); font-style: italic; font-size: 1.15rem; }
 
 /* entry lists: papers, chapters, reviews */
 .entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
@@ -263,9 +255,7 @@ footer { color: var(--muted); font-size: 0.98rem; border-top: 1px solid var(--ru
   .main-inner { margin-left: 0; padding-block: 2.25rem 3rem; gap: 3.25rem; }
 }
 @media (max-width: 520px) {
-  .facts { grid-template-columns: minmax(0, 1fr); row-gap: 0.15rem; }
-  .facts dd { margin-bottom: 0.6rem; }
-  .talk { grid-template-columns: minmax(0, 1fr); }
+      .talk { grid-template-columns: minmax(0, 1fr); }
   .entry { grid-template-columns: minmax(0, 1fr); }
   .entry .yr { text-align: left; padding-top: 0.15rem; }
 }
@@ -310,22 +300,11 @@ footer { color: var(--muted); font-size: 0.98rem; border-top: 1px solid var(--ru
           <p>I'm a Vanier Scholar and PhD candidate in philosophy at the University of British Columbia. I work on the philosophy of emotion and imagination, at the intersection of philosophy of mind, aesthetics, and South Asian philosophy. My doctoral research focuses on <em>rasa</em> (aesthetic emotion) theory in Classical Sanskrit and modern South Asian aesthetics, and on the experience of death and dying. I also work on the philosophical psychology of daydreaming and other imaginative experiences.</p>
           <p>I am writing a book on death and imagination for Columbia University Press. Beyond philosophy, I am a publishing poet and hold an MFA in poetry from the University of Virginia, where, as a Poe/Faulkner Fellow, I taught poetry courses and served as Editor-in-Chief of the literary magazine <em>Meridian</em>.</p>
         </div>
-        <dl class="facts">
-          <dt>Dissertation</dt>
-          <dd><span class="title">Life’s Painful Beauty: Rasa and Deathbed Aesthetics</span></dd>
-          <dt>Committee</dt>
-          <dd>Evan Thompson (supervisor), Catherine Prueitt (co-supervisor), Dominic McIver Lopes</dd>
-          <dt>AOS</dt>
-          <dd>Philosophy of Mind · Aesthetics · Indian Philosophy</dd>
-          <dt>AOC</dt>
-          <dd>Buddhist Philosophy · Value Theory</dd>
-          <dt>Languages</dt>
-          <dd>Classical Sanskrit (advanced reading and translation)</dd>
-        </dl>
       </section>
 
       <section id="research" aria-labelledby="research-h">
         <h2 id="research-h">Research</h2>
+        <p class="diss">Dissertation: <em>Life’s Painful Beauty: Rasa and Deathbed Aesthetics</em>, supervised by Evan Thompson and Catherine Prueitt.</p>
 
         <div class="block">
           <h3>Book</h3>
